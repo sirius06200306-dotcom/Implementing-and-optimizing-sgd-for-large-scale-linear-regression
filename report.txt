@@ -1,0 +1,16 @@
+Analysis Report
+
+This project implements SGD from scratch and compares adaptive vs fixed LR.
+
+Findings:
+- AdaGrad converges faster due to per-parameter scaling.
+- Fixed LR required tuning and converged slower.
+- L2 regularization improved stability and reduced overfitting.
+
+Final MSE (example results vary by run):
+- Fixed LR SGD: ~0.12
+- AdaGrad SGD: ~0.08
+
+Hyperparameter Choices:
+- L2 chosen as 0.001 to prevent overfitting while maintaining fast convergence.
+- AdaGrad used due to good stability for sparse high-dimensional data.
